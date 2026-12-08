@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How We Use AI — Strategies By Design</title>
+<meta name="description" content="How Strategies By Design uses AI in client work: human judgment, AI-assisted, always accountable.">
+<link rel="canonical" href="https://strategiesbydesigngroup.com/How-We-Use-AI.dc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Strategies By Design">
+<meta property="og:title" content="How We Use AI — Strategies By Design">
+<meta property="og:description" content="How Strategies By Design uses AI in client work: human judgment, AI-assisted, always accountable.">
+<meta property="og:url" content="https://strategiesbydesigngroup.com/How-We-Use-AI.dc.html">
+<meta property="og:image" content="https://strategiesbydesigngroup.com/assets/logo-mark.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How We Use AI — Strategies By Design">
+<meta name="twitter:description" content="How Strategies By Design uses AI in client work: human judgment, AI-assisted, always accountable.">
+<meta name="twitter:image" content="https://strategiesbydesigngroup.com/assets/logo-mark.png">
+<link rel="icon" type="image/png" href="assets/logo-mark.png">
+<link rel="apple-touch-icon" href="assets/logo-mark.png">
+<script src="./support.js"></script>
+<script src="motion.js" defer></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600;700&family=Cinzel:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0;background:#fff}
+  *{box-sizing:border-box}
+  @keyframes sbdFade{from{opacity:0}to{opacity:1}}
+</style>
+</helmet>
+
+<div style="font-family:'Public Sans',sans-serif;color:#333;background:#fff">
+  <dc-import name="SiteHeader" active="" hint-size="100%,76px"></dc-import>
+
+  <section style="background:linear-gradient(180deg,#F8FAFB 0%,#fff 100%);border-bottom:1px solid #E4E8EC">
+    <div style="max-width:820px;margin:0 auto;padding:72px 32px 48px">
+      <div style="display:inline-flex;align-items:center;gap:10px;font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#1E6FBF"><span style="width:24px;height:1.5px;background:#1E6FBF"></span>AI policy</div>
+      <h1 style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:clamp(32px,4.2vw,46px);line-height:1.08;letter-spacing:-0.025em;color:#1E3A5F;margin:18px 0 0">How We Use AI</h1>
+      <p style="font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:19px;line-height:1.5;color:#1E6FBF;margin:14px 0 0">Human judgment, AI-assisted, always accountable.</p>
+      <p style="font-size:17px;line-height:1.7;color:#5A6470;margin:22px 0 0">Strategies By Design helps institutions adopt AI responsibly, and we hold our own practice to the same standard. Human Intelligence + Augmented Intelligence = Value, redesigned.</p>
+    </div>
+  </section>
+
+  <section style="max-width:820px;margin:0 auto;padding:56px 32px 88px">
+    <sc-for list="{{ sections }}" as="s" hint-placeholder-count="5">
+      <div style="margin-bottom:38px">
+        <h2 style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:21px;letter-spacing:-0.01em;color:#1E3A5F;margin:0 0 12px;padding-left:16px;border-left:3px solid #3DAE2B">{{ s.title }}</h2>
+        <p style="font-size:16.5px;line-height:1.74;color:#5A6470;margin:0">{{ s.body }}</p>
+      </div>
+    </sc-for>
+    <div style="margin-top:44px;background:#F2F4F6;border:1px solid #E4E8EC;border-radius:14px;padding:26px 28px">
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:16px;color:#1E3A5F;margin-bottom:6px">Questions?</div>
+      <p style="font-size:15.5px;line-height:1.6;color:#5A6470;margin:0">Contact <a href="mailto:engage@strategiesbydesigngroup.com" style="color:#1E6FBF;text-decoration:none;font-weight:600">engage@strategiesbydesigngroup.com</a></p>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      sections: [
+        { title:'How we use AI', body:'We may use AI tools to support tasks such as research synthesis, drafting, and analysis. Our consultants review every AI-assisted output, and they remain responsible for the final work.' },
+        { title:'How we protect your information', body:'We make every effort to ensure your data is protected and do not enter personally identifiable data into public AI tools.' },
+        { title:'When you bring the tools', body:'If you\'d like us to use one of your AI tools, we will discuss its intended use and any concerns before our team uses it.' },
+        { title:'Every consultant can pause', body:'Our consultants are trained and authorized to pause our team\'s use of any AI tool if data protection, the tool\'s trustworthiness, or the integrity of the work is in question. Our leadership then decides how to proceed and tells you.' },
+        { title:'Transparency from day one', body:'At the start of each engagement, we share a short disclosure describing how AI will be used in your work.' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
